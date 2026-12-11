@@ -6,7 +6,7 @@ services:
       context: .
       dockerfile: Dockerfile
     ports:
-      - "3015:3015"
+      - "127.0.0.1:3015:3015"
     restart: always
     # 资源限制
     deploy:

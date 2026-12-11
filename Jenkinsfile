@@ -44,7 +44,7 @@ pipeline {
         bat '''
         docker run -d ^
           --name %APP_NAME% ^
-          -p %PORT%:%PORT% ^
+          -p 127.0.0.1:%PORT%:%PORT% ^
           --restart always ^
           --memory 256m ^
           --cpus 0.5 ^
